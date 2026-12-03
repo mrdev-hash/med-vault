@@ -19,7 +19,7 @@ Keeping track of prescriptions, lab results and daily medicines for several fami
 
 | Alarms | People | Reports | Medicine scan |
 | :---: | :---: | :---: | :---: |
-| ![Alarms](docs/screenshots/alarms.png) | ![People](docs/screenshots/people.png) | ![Reports](docs/screenshots/reports.png) | ![Scan](docs/screenshots/scan.png) |
+| ![Alarms](docs/screenshots/alarms.jpg) | ![People](docs/screenshots/people.jpg) | ![Reports](docs/screenshots/reports.jpg) | ![Scan](docs/screenshots/scan.jpg) |
 
 ## Features
 
